@@ -1,0 +1,11 @@
+venv/
+data/raw/
+data/annotated/
+*.pt
+*.onnx
+*.mp4
+*.avi
+__pycache__/
+*.pyc
+.env
+results/
